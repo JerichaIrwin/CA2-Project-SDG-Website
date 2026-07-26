@@ -1,0 +1,61 @@
+/* ─── Body defaults ─────────── */
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f9f9f9;
+color: #333333;
+}
+/* ─── Navigation bar ─────────── */
+nav {
+background-color: #1F3864;
+padding: 14px 20px;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin-right: 18px;
+}
+nav a:hover {
+color: #FFC000;
+}
+/* ─── Headings ───────────────── */
+h1 { color: #1F3864; font-size: 70px;}
+h2 { color: #2E74B5; }
+
+footer {
+background-color: #1F3864;
+padding: 14px 20px;
+color: white;
+}
+
+/* CSS — Form Layout */
+
+/* Centre the form */
+form {
+max-width: 480px;
+margin: 0 auto;
+background: white;
+padding: 30px;
+border: 1px solid #dddddd;
+border-radius: 8px;
+}
+label {
+display: block;
+margin-bottom: 6px;
+font-weight: bold;
+}
+input, textarea {
+width: 100%;
+padding: 10px;
+margin-bottom: 16px;
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+button[type='submit'] {
+width: 100%;
+padding: 12px;
+background: #2E74B5;
+color: white; border: none;
+border-radius: 4px;
+cursor: pointer;
+}
