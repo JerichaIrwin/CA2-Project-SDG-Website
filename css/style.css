@@ -94,7 +94,7 @@ calculator {
 }
 
 calculate {
-	width: 100%;
+	width: 50%;
 	padding: 12px;
 	background: #2E74B5;
 	color: white; border: none;
