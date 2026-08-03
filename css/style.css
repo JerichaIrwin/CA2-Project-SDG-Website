@@ -69,23 +69,22 @@ button[type='submit'] {
 	cursor: pointer;
 }
 
-.container {
+container {
 	margin: 0 auto;
 	display: flex;
 }
 
-.img {
+img {
 	height: 100px;
 }
 
-.future__card {
+future__card {
 	background-color: #fff;
 	border-radius: 5px;
 	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
 }
 
 calculator {
-
 	max-width: 480px;
 	margin: 0 auto;
 	background: white;
@@ -94,7 +93,7 @@ calculator {
 	border-radius: 8px;
 }
 
-.calculate {
+calculate {
 	width: 100%;
 	padding: 12px;
 	background: #2E74B5;
@@ -103,7 +102,7 @@ calculator {
 	cursor: pointer;
 }
 
-.card {
+card {
   display: flex;
   align-items: column;
   gap: 16px;
@@ -115,32 +114,32 @@ calculator {
   margin: 5px;
 }
 
-.card__content {
+card__content {
   flex: 1 1 auto;
   gap: 5px;
   min-width: 0;
 }
 
-.card--plastic {
+card--plastic {
   background-color: orange;
 }
 
-.card--paper {
+card--paper {
 	background-color: skyblue;
 }
 
-.card--glass {
+card--glass {
 	background-color: lightgreen;
 }
 
-.card--ewaste {
+card--ewaste {
 	background-color: palevioletred;
 }
 
-.card--metal {
+card--metal {
 	background-color: yellow;
 }
 
-.card--food {
+card--food {
 	background-color: burlywood;
 } 
