@@ -84,7 +84,7 @@ button[type='submit'] {
 	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
 }
 
-.calculator {
+calculator {
 
 	max-width: 480px;
 	margin: 0 auto;
