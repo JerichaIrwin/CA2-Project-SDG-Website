@@ -1,61 +1,146 @@
 /* ─── Body defaults ─────────── */
 body {
-font-family: Arial, sans-serif;
-margin: 0;
-background-color: #f9f9f9;
-color: #333333;
+	min-height: 100vh;
+	font-family: Arial, sans-serif;
+	margin: 0px;
+	background-color: #f9f9f9;
+	color: #333333;
+	display: flex;
+	flex-direction: column;
 }
-/* ─── Navigation bar ─────────── */
-nav {
-background-color: #1F3864;
-padding: 14px 20px;
+
+header {
+	display: flex;
+	flex-direction: column;
 }
-nav a {
-color: white;
-text-decoration: none;
-margin-right: 18px;
-}
-nav a:hover {
-color: #FFC000;
-}
-/* ─── Headings ───────────────── */
-h1 { color: #1F3864; font-size: 70px;}
-h2 { color: #2E74B5; }
 
 footer {
-background-color: #1F3864;
-padding: 14px 20px;
-color: white;
+	background-color: #1F3864;
+	padding: 14px 20px;
+	color: white;
+	margin-top: auto;
 }
+
+/* ─── Navigation bar ─────────── */
+nav {
+	background-color: #1F3864;
+	padding: 14px 20px;
+}
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-right: 18px;
+}
+nav a:hover {
+	color: #FFC000;
+}
+/* ─── Headings ───────────────── */
+h1 { color: #1F3864; font-size: 70px; }
+h2 { color: #2E74B5; }
+
 
 /* CSS — Form Layout */
-
-/* Centre the form */
 form {
-max-width: 480px;
-margin: 0 auto;
-background: white;
-padding: 30px;
-border: 1px solid #dddddd;
-border-radius: 8px;
+	max-width: 480px;
+	margin: 0 auto;
+	background: white;
+	padding: 30px;
+	border: 1px solid #dddddd;
+	border-radius: 8px;
 }
 label {
-display: block;
-margin-bottom: 6px;
-font-weight: bold;
+	display: block;
+	margin-bottom: 6px;
+	font-weight: bold;
 }
 input, textarea {
-width: 100%;
-padding: 10px;
-margin-bottom: 16px;
-border: 1px solid #ccc;
-border-radius: 4px;
+	width: 100%;
+	padding: 10px;
+	margin-bottom: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
 }
 button[type='submit'] {
-width: 100%;
-padding: 12px;
-background: #2E74B5;
-color: white; border: none;
-border-radius: 4px;
-cursor: pointer;
+	width: 100%;
+	padding: 12px;
+	background: #2E74B5;
+	color: white; border: none;
+	border-radius: 4px;
+	cursor: pointer;
 }
+
+.container {
+	margin: 0 auto;
+	display: flex;
+}
+
+.img {
+	height: 100px;
+}
+
+.future__card {
+	background-color: #fff;
+	border-radius: 5px;
+	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
+}
+
+.calculator {
+
+	max-width: 480px;
+	margin: 0 auto;
+	background: white;
+	padding: 30px;
+	border: 1px solid #dddddd;
+	border-radius: 8px;
+}
+
+.calculate {
+	width: 100%;
+	padding: 12px;
+	background: #2E74B5;
+	color: white; border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.card {
+  display: flex;
+  align-items: column;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
+  margin: 5px;
+}
+
+.card__content {
+  flex: 1 1 auto;
+  gap: 5px;
+  min-width: 0;
+}
+
+.card--plastic {
+  background-color: orange;
+}
+
+.card--paper {
+	background-color: skyblue;
+}
+
+.card--glass {
+	background-color: lightgreen;
+}
+
+.card--ewaste {
+	background-color: palevioletred;
+}
+
+.card--metal {
+	background-color: yellow;
+}
+
+.card--food {
+	background-color: burlywood;
+} 
