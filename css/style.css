@@ -84,7 +84,7 @@ future__card {
 	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
 }
 
-calculator {
+.calculator {
 	max-width: 480px;
 	margin: 0 auto;
 	background: white;
@@ -93,7 +93,7 @@ calculator {
 	border-radius: 8px;
 }
 
-calculate {
+.calculate {
 	width: 50%;
 	padding: 12px;
 	background: #2E74B5;
