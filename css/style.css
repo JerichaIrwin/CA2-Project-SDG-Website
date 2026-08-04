@@ -69,7 +69,7 @@ button[type='submit'] {
 	cursor: pointer;
 }
 
-container {
+.container {
 	margin: 0 auto;
 	display: flex;
 }
@@ -78,7 +78,7 @@ img {
 	height: 100px;
 }
 
-future__card {
+.future__card {
 	background-color: #fff;
 	border-radius: 5px;
 	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.15);
@@ -102,7 +102,7 @@ future__card {
 	cursor: pointer;
 }
 
-card {
+.card {
   display: flex;
   align-items: column;
   gap: 16px;
@@ -114,32 +114,20 @@ card {
   margin: 5px;
 }
 
-card__content {
+.card__content {
   flex: 1 1 auto;
   gap: 5px;
   min-width: 0;
 }
 
-card--plastic {
-  background-color: orange;
-}
+.card--plastic { background-color: orange; }
 
-card--paper {
-	background-color: skyblue;
-}
+.card--paper { background-color: skyblue; }
 
-card--glass {
-	background-color: lightgreen;
-}
+.card--glass { background-color: lightgreen; }
 
-card--ewaste {
-	background-color: palevioletred;
-}
+.card--ewaste {	background-color: palevioletred; }
 
-card--metal {
-	background-color: yellow;
-}
+.card--metal {	background-color: yellow; }
 
-card--food {
-	background-color: burlywood;
-} 
+.card--food {	background-color: burlywood; } 
